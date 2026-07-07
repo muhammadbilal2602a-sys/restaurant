@@ -1,0 +1,56 @@
+nav{
+    background-color: rgb(252, 139, 10);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100vw;
+    height: 70px;
+ 
+}
+.btn{
+
+background-color: brown;
+color: black;
+transition: all 5s ease;
+}
+.btn:hover{
+background-color: rgb(218, 188, 151);
+color: blue;
+transform: scaleX(1)}
+
+
+h1{
+font-size: 40px;
+
+
+
+}
+.khan{
+display: flex;
+justify-content: space-between;
+align-items: center;
+list-style: none;
+gap: 10px;
+
+}
+.hero::before{
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNmJ3ymPIMejOylqT8jBFrSZW2IHopkXctTg&s');
+height: 90vh;
+width: 100%;
+background-repeat: no-repeat;
+background-size: cover;
+z-index: -45;
+
+}
+.hero{
+color: brown;
+
+}
+
+
+
+
